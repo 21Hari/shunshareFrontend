@@ -1,0 +1,46 @@
+.metrics-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+
+.total-orders {
+    background-color: #2563eb;
+  
+}
+
+.total-revenue {
+    background-color: #16a34a;
+    
+}
+
+.avg-order-value {
+    background-color: #f59e0b;
+   
+}
+
+.card h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.card p {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
